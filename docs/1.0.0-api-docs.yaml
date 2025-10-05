@@ -118,5 +118,4 @@ paths:
                 $ref: "#/components/schemas/OBReadAccount6"
 components:
   schemas:
-    OBReadAccount6:
-      type: object
+    OBReadAccount6: {}
